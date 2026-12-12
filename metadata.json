@@ -1,0 +1,6 @@
+{
+  "name": "THE STUDIO - 더 스튜디오",
+  "description": "전문 촬영 공간과 장비를 갖춘 더 스튜디오의 3단계 반응형 웹사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
